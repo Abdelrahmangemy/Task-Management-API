@@ -1,26 +1,5 @@
 # Task Management REST API
 
-A production-ready Task Management system built with Laravel 10+ featuring JWT authentication, role-based access control, audit logging, and comprehensive API documentation.
-
-## Features
-
-- ✅ JWT Authentication (Laravel Sanctum)
-- ✅ Role-based Access Control (Admin/User)
-- ✅ Complete Task CRUD Operations
-- ✅ Advanced Filtering & Search
-- ✅ Audit Logging System
-- ✅ Email Notifications
-- ✅ Swagger API Documentation
-- ✅ Comprehensive Test Coverage (60%+)
-
-## Tech Stack
-
-- Laravel 10+
-- MySQL/PostgreSQL
-- Laravel Sanctum (JWT)
-- L5-Swagger
-- PHPUnit/Pest
-
 ## Quick Setup
 
 ### Prerequisites
@@ -255,16 +234,6 @@ tests/
 - Resource Pattern (API responses)
 - Request Validation (form requests)
 
-## Security Features
-
-- JWT token authentication
-- Role-based authorization
-- Input validation & sanitization
-- CSRF protection
-- Rate limiting
-- SQL injection prevention (Eloquent ORM)
-- XSS protection
-
 ## Audit Logging
 
 Every create/update/delete operation is automatically logged with:
@@ -298,8 +267,6 @@ MAIL_PASSWORD=your_password
 - Database indexing on frequently queried fields
 - Eager loading to prevent N+1 queries
 - Pagination for large datasets
-- Query caching (optional)
-- API response caching (optional)
 
 ## Troubleshooting
 
@@ -329,24 +296,3 @@ MAIL_PASSWORD=your_password
 - [ ] Task categories/tags
 - [ ] Advanced reporting & analytics
 - [ ] Export tasks (PDF/Excel)
-- [ ] Task templates
-
-## Contributing
-
-1. Fork the repository
-2. Create feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit changes (`git commit -m 'Add AmazingFeature'`)
-4. Push to branch (`git push origin feature/AmazingFeature`)
-5. Open Pull Request
-
-## License
-
-This project is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
-
-## Contact
-
-For questions or issues, please open an issue in the GitHub repository.
-
----
-
-**Built with ❤️ for Estarta Solutions**

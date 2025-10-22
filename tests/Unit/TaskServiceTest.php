@@ -5,7 +5,6 @@ namespace Tests\Unit;
 use App\Models\Task;
 use App\Models\User;
 use App\Services\TaskService;
-use App\Repositories\TaskRepository;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Tests\TestCase;
 
